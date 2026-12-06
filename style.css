@@ -7,6 +7,7 @@
   --color-secondary-navy: #1C2541;
   --color-slate-blue: #3A506B;
   --color-teal: #5BC0BE;
+  --color-teal-dark: #009688;
   --color-background: #F7F9FC;
   --color-surface: #FFFFFF;
   --color-border: #E5EAF0;
@@ -209,9 +210,9 @@ button {
 }
 
 .btn-secondary:hover {
-  border-color: var(--color-teal);
-  color: var(--color-teal);
-  background-color: rgba(91, 192, 190, 0.08);
+  border-color: var(--color-teal-dark);
+  color: var(--color-teal-dark);
+  background-color: rgba(0, 150, 136, 0.08);
 }
 
 .nav-cta {
@@ -337,7 +338,7 @@ button {
   font-weight: 600;
   letter-spacing: 0.15em;
   text-transform: uppercase;
-  color: var(--color-teal);
+  color: var(--color-teal-dark);
   margin-bottom: var(--space-4);
 }
 
@@ -457,7 +458,7 @@ button {
 .highlight-title {
   font-size: var(--font-size-sm);
   font-weight: 600;
-  color: var(--color-teal);
+  color: var(--color-teal-dark);
   letter-spacing: 0.05em;
   text-transform: uppercase;
   margin-bottom: var(--space-2);
@@ -499,8 +500,8 @@ button {
 }
 
 .skill-tag:hover {
-  border-color: var(--color-teal);
-  color: var(--color-teal);
+  border-color: var(--color-teal-dark);
+  color: var(--color-teal-dark);
   box-shadow: var(--shadow-sm);
 }
 
@@ -583,8 +584,8 @@ button {
 }
 
 .tech-tag:hover {
-  border-color: var(--color-teal);
-  color: var(--color-teal);
+  border-color: var(--color-teal-dark);
+  color: var(--color-teal-dark);
 }
 
 .project-links {
@@ -599,7 +600,7 @@ button {
   gap: var(--space-1);
   font-size: var(--font-size-sm);
   font-weight: 600;
-  color: var(--color-teal);
+  color: var(--color-teal-dark);
   transition: color var(--transition-fast);
 }
 
@@ -629,9 +630,9 @@ button {
 }
 
 .status-in-dev {
-  background-color: rgba(91, 192, 190, 0.15);
-  color: var(--color-teal);
-  border: 1px solid rgba(91, 192, 190, 0.3);
+  background-color: rgba(0, 150, 136, 0.15);
+  color: var(--color-teal-dark);
+  border: 1px solid rgba(0, 150, 136, 0.3);
 }
 
 /* ==========================================================================
@@ -682,9 +683,9 @@ button {
 }
 
 .contact-link:hover {
-  border-color: var(--color-teal);
-  color: var(--color-teal);
-  background-color: rgba(91, 192, 190, 0.08);
+  border-color: var(--color-teal-dark);
+  color: var(--color-teal-dark);
+  background-color: rgba(0, 150, 136, 0.08);
   transform: translateY(-2px);
   box-shadow: var(--shadow-md);
 }
@@ -706,7 +707,7 @@ button {
 }
 
 .contact-link:hover .external-icon {
-  color: var(--color-teal);
+  color: var(--color-teal-dark);
   transform: translate(2px, -2px);
 }
 
