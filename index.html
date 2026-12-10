@@ -9,12 +9,18 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header class="header" id="header">
         <nav class="nav container" aria-label="Main navigation">
             <a href="#" class="logo" aria-label="Go to homepage">Heet Patidar</a>
-            <ul class="nav-links">
+            <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#home" class="nav-link">Home</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
                 <li><a href="#projects" class="nav-link">Projects</a></li>
@@ -96,78 +102,13 @@
                     <h2 id="projects-heading" class="section-title">Things I've Been Building</h2>
                     <p class="section-subtitle">A few projects where I've been learning, experimenting, and putting ideas into practice.</p>
                 </header>
-                <div class="projects-grid">
-                    <article class="project-card">
-                        <div class="project-content">
-                            <h3 class="project-title">Umiya Sales & Service</h3>
-                            <p class="project-description">
-                                A web project developed for Umiya Sales & Service Kukshi to establish an online presence and present its business information.
-                            </p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML</span>
-                                <span class="tech-tag">CSS</span>
-                                <span class="tech-tag">JavaScript</span>
-                            </div>
-                            <div class="project-links">
-                                <a href="https://umiya-sales-and-service-kukshi.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    Live Demo
-                                    <svg class="external-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                        <polyline points="15 3 21 3 21 9"></polyline>
-                                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                                    </svg>
-                                </a>
-                                <a href="https://github.com/heetpatidar09/Umiya-Sales-And-Service-Kukshi" target="_blank" rel="noopener noreferrer" class="project-link">
-                                    GitHub
-                                    <svg class="external-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                        <polyline points="15 3 21 3 21 9"></polyline>
-                                        <line x1="10" y1="14" x2="21" y2="3"></line>
-                                    </svg>
-                                </a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-content">
-                            <h3 class="project-title">Employee Leave & HR Management System</h3>
-                            <p class="project-description">
-                                A student project concept focused on simplifying employee leave applications, approval workflows, and HR management.
-                            </p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML</span>
-                                <span class="tech-tag">CSS</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Java</span>
-                                <span class="tech-tag">Spring Boot</span>
-                                <span class="tech-tag">MySQL</span>
-                            </div>
-                            <div class="project-status">
-                                <span class="status-badge status-in-dev">In Development</span>
-                            </div>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-content">
-                            <h3 class="project-title">Flatmate Finder</h3>
-                            <p class="project-description">
-                                A platform concept designed to help students and working professionals discover suitable flatmates and shared accommodation.
-                            </p>
-                            <div class="project-tech">
-                                <span class="tech-tag">HTML</span>
-                                <span class="tech-tag">CSS</span>
-                                <span class="tech-tag">JavaScript</span>
-                                <span class="tech-tag">Java</span>
-                                <span class="tech-tag">Spring Boot</span>
-                                <span class="tech-tag">MySQL</span>
-                            </div>
-                            <div class="project-status">
-                                <span class="status-badge status-in-dev">In Development</span>
-                            </div>
-                        </div>
-                    </article>
+                <div class="project-filters" role="group" aria-label="Project category filters">
+                    <button type="button" class="filter-btn active" data-filter="All">All</button>
+                    <button type="button" class="filter-btn" data-filter="HTML/CSS">HTML/CSS</button>
+                    <button type="button" class="filter-btn" data-filter="JavaScript">JavaScript</button>
+                </div>
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Dynamic project cards rendered via script.js -->
                 </div>
             </div>
         </section>
